@@ -1,14 +1,13 @@
 ## Account
 Create an account at http://trakt.tv if you don't already have one.
 
-**Username**
+#### Username
 *Your trakt.tv username*
 
-**Password**
+#### Password
 *Your trakt.tv password*
 
 ## Scrobble
-
 *Scrobbling* updates your trakt profile while you are watching something in Plex.
 
 #### Scrobble
@@ -18,7 +17,6 @@ Create an account at http://trakt.tv if you don't already have one.
 *When your watching progress of a video exceeds this percentage, "lock in" / confirm the scrobble*
 
 ## Sync
-
 *Syncing* keeps your data in sync between Plex and trakt - publishing your collection, marking
 previously watched media as "seen" and updating your ratings.
 
@@ -67,7 +65,6 @@ Runs a full sync when:
 *Runs a sync at a user-defined interval*
 
 ## Filter
-
 Filters allow you to specify which users and clients should scrobble to your trakt.tv account,
 they are usually required when you share your server with other people. Without any filters
 activity from all connected users (local + remote) will be scrobbled to **your** trakt.tv account.
