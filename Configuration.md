@@ -113,4 +113,4 @@ to allow scrobbling from.
  * **WebSocket** - Receive real-time activity notifications via the "Now Playing" API. *(PlexPass subscription is required)*
 
 #### Logging - Write tracing events
-*Enable the writing of TRACE events to the log file, helps when debugging issues*
+*Enable/disable the writing of TRACE events to the log file, helps when debugging issues*
