@@ -24,16 +24,16 @@ See [Logging - Write tracing events](Configuration#logging---write-tracing-event
 
 **Windows XP, Server 2003**
 
-    %USERPROFILE%\Local Settings\Application Data\Plex Media Server\Logs\PMS Plugin Logs\com.plexapp.plugins.spotify2.log
+    %USERPROFILE%\Local Settings\Application Data\Plex Media Server\Logs\PMS Plugin Logs\com.plexapp.plugins.trakttv.log
 
 **Windows Vista, 7, 8**
 
-    %LOCALAPPDATA%\Plex Media Server\Logs\PMS Plugin Logs\com.plexapp.plugins.spotify2.log
+    %LOCALAPPDATA%\Plex Media Server\Logs\PMS Plugin Logs\com.plexapp.plugins.trakttv.log
 
 ### OS X
 
-    ~/Library/Logs/PMS Plugin Logs/com.plexapp.plugins.spotify2.log
+    ~/Library/Logs/PMS Plugin Logs/com.plexapp.plugins.trakttv.log
 
 ### Linux
 
-    $PLEX_HOME/Library/Application Support/Plex Media Server/Logs/PMS Plugin Logs/com.plexapp.plugins.spotify2.log
+    $PLEX_HOME/Library/Application Support/Plex Media Server/Logs/PMS Plugin Logs/com.plexapp.plugins.trakttv.log
