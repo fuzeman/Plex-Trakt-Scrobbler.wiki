@@ -63,4 +63,4 @@
 
 #### Known Issues
 
- - *(none)*
+ - ```Global Filter - Libraries``` isn't being applied to syncs
