@@ -63,7 +63,5 @@
 
 #### Known Issues
 
- - **Scrobble**
-    - Currently watching items sometimes aren't visible on your trakt.tv profile *(until you pause, then resume the video)*
  - **Sync**
     - ```Global Filter - Libraries``` isn't being applied to syncs
