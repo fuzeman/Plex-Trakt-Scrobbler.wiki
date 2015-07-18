@@ -56,8 +56,6 @@
      - Playlist (Watchlist, Lists) syncing support ([#111](https://github.com/trakt/Plex-Trakt-Scrobbler/issues/111))
      - Implement ```Cancel``` button on the sync controls menu
      - Implement ```changed``` and ```removed``` push data handlers
- - **Remote**
-     - Finish new configuration interface *(for easier multi-user configuration)*
  - **Updater**
      - Build new self-updater to replace UAS
 
