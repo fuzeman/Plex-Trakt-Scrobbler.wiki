@@ -7,7 +7,7 @@
 
 ## Changes
 
-[Full Diff](https://github.com/trakt/Plex-Trakt-Scrobbler/compare/v0.9.1.26...v0.9.9.1-beta)
+[Full Diff](https://github.com/trakt/Plex-Trakt-Scrobbler/compare/v0.9.1.26...v0.9.10.1-beta)
 
 #### Added
 
