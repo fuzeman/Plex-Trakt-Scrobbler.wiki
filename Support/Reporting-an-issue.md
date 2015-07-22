@@ -1,4 +1,3 @@
-## Reporting an issue
 When reporting an issue we require some information to help identify what it causing the issue.
 
 Ideally we need:
