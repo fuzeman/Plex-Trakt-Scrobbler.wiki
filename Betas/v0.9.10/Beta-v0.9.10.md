@@ -3,11 +3,11 @@
 #### Links
  - [Updates](https://github.com/trakt/Plex-Trakt-Scrobbler/issues/193)
  - [Discussion](https://github.com/trakt/Plex-Trakt-Scrobbler/issues/194)
- - [User configuration](Beta-v0.9.9-User-configuration) details
+ - [User configuration](Beta-v0.9.10-User-configuration) details
 
 ## Changes
 
-[Full Diff](https://github.com/trakt/Plex-Trakt-Scrobbler/compare/v0.9.1.26...v0.9.10.1-beta)
+[Full Diff](https://github.com/trakt/Plex-Trakt-Scrobbler/compare/v0.9.1.26...v0.9.10.2-beta)
 
 #### Added
 
