@@ -54,7 +54,6 @@
      - Playback progress changes aren't sent to trakt.tv *(requires trakt.tv API support)*
      - Show ratings aren't sent to trakt.tv
      - Playlist (Watchlist, Lists) syncing support ([#111](https://github.com/trakt/Plex-Trakt-Scrobbler/issues/111))
-     - ~~Implement ```Cancel``` button on the sync controls menu~~ *(will be included in the next beta release)*
      - Implement ```changed``` and ```removed``` push data handlers
  - **Updater**
      - Build new self-updater to replace UAS
