@@ -7,7 +7,7 @@
 
 ## Changes
 
-[Full Diff](https://github.com/trakt/Plex-Trakt-Scrobbler/compare/v0.9.1.26...v0.9.10.2-beta)
+[Full Diff](https://github.com/trakt/Plex-Trakt-Scrobbler/compare/v0.9.1.26...v0.9.10.3-beta)
 
 #### Added
 
@@ -59,6 +59,3 @@
      - Build new self-updater to replace UAS
 
 #### Known Issues
-
- - **Sync**
-    - ```Global Filter - Libraries``` isn't being applied to syncs
