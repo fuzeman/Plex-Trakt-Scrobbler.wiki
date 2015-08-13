@@ -44,17 +44,15 @@
  - **Configuration**
      - ```Sync - Ratings - Conflict resolution```
      - ```Sync - Clean collection``` *(collection cleaning hasn't been implemented yet)*
-     - ```Sync - Run after library updates```
-     - ```Sync - Run every```
  - **Messages**
      - Display descriptive messages for common errors/exceptions
  - **Metadata**
      - AniDB support ([#190](https://github.com/trakt/Plex-Trakt-Scrobbler/issues/190))
  - **Sync**
      - Playback progress changes aren't sent to trakt.tv *(requires trakt.tv API support)*
-     - Show ratings aren't sent to trakt.tv
      - Playlist (Watchlist, Lists) syncing support ([#111](https://github.com/trakt/Plex-Trakt-Scrobbler/issues/111))
      - Implement ```changed``` and ```removed``` push data handlers
+     - Display syncing progress and estimated time remaining
  - **Updater**
      - Build new self-updater to replace UAS
 
