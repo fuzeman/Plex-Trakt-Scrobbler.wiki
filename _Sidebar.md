@@ -1,6 +1,7 @@
 [**Configuration**](Configuration)  
 
 [**Frequently asked questions**](FAQ)  
+[**Knowledge Base**](KB)  
 
 [**Support**](Support)  
 [Log files](Log-files)  
