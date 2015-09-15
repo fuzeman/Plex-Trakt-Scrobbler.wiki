@@ -43,7 +43,6 @@
 
  - **Configuration**
      - ```Sync - Ratings - Conflict resolution```
-     - ```Sync - Clean collection``` *(collection cleaning hasn't been implemented yet)*
  - **Messages**
      - Display descriptive messages for common errors/exceptions
  - **Metadata**
