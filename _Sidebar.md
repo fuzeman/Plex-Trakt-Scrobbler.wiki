@@ -1,6 +1,12 @@
 [**Configuration**](Configuration)  
 
-[**Frequently asked questions**](FAQ)  
+[**Frequently asked questions**](Frequently-asked-questions)  
+[General](FAQ---General)  
+[Installation](FAQ---Installation)  
+[Configuration](FAQ---Configuration)  
+[Scrobbling](FAQ---Scrobbling)  
+[Syncing](FAQ---Syncing)  
+
 [**Knowledge Base**](KB)  
 
 [**Support**](Support)  
