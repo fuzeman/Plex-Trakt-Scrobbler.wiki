@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**CONFIGURATION**](Configuration)  
+[**Home**](Home) > [**Configuration**](Configuration)  
 
 [Authentication PIN](Configuration#authentication-pin)  
 [Scrobble](Configuration#scrobble)  
