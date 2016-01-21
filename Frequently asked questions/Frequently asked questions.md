@@ -1,8 +1,8 @@
 ### General
 
- 1. Why isn't this plugin listed in the "Channel Directory"?
- 2. Which Operating Systems / Platforms are supported?
- 3. Which Metadata Agents are supported?
+ 1. [Why is this plugin not listed in the "Channel Directory"?](FAQ---General#1-why-is-this-plugin-not-listed-in-the-channel-directory)
+ 2. [Which Operating Systems / Platforms are supported?](FAQ---General#2-which-operating-systems--platforms-are-supported)
+ 3. [Which Metadata Agents are supported?](FAQ---General#3-which-metadata-agents-are-supported)
 
 ### Installation
 
