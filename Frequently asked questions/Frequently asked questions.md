@@ -17,8 +17,8 @@
 
 ### Scrobbling
 
- 1. Why are videos not being scrobbled to my profile?
- 2. Why are videos watched by other users being scrobbled to my profile?
+ 1. [Why are videos not being scrobbled to my profile?](FAQ---Scrobbling#1-why-are-videos-not-being-scrobbled-to-my-profile)
+ 2. [Why are videos watched by other users being scrobbled to my profile?](FAQ---Scrobbling#2-why-are-videos-watched-by-other-users-being-scrobbled-to-my-profile)
 
 ### Syncing
 
