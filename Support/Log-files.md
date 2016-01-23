@@ -1,26 +1,26 @@
-## Location of log files
+### Location of log files
 
 *https://support.plex.tv/hc/en-us/articles/201106148-Channel-Log-Files*
 
-### Windows
+#### Windows
 
 **Windows XP, Server 2003**
 
     %USERPROFILE%\Local Settings\Application Data\Plex Media Server\Logs\PMS Plugin Logs\com.plexapp.plugins.trakttv.log
 
-**Windows Vista, 7, 8**
+**Windows Vista, 7, 8, 8.1, 10**
 
     %LOCALAPPDATA%\Plex Media Server\Logs\PMS Plugin Logs\com.plexapp.plugins.trakttv.log
 
-### OS X
+#### OS X
 
     ~/Library/Logs/PMS Plugin Logs/com.plexapp.plugins.trakttv.log
 
-### Linux
+#### Linux
 
     $PLEX_HOME/Library/Application Support/Plex Media Server/Logs/PMS Plugin Logs/com.plexapp.plugins.trakttv.log
 
-## Debug Logging
+### Debug Logging
 
 Enabling debug logging is very helpful when reporting issues, this can be enabled with the following steps:
 
