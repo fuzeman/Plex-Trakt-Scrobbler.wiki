@@ -11,9 +11,9 @@
 
 ### Configuration
 
- 1. How do I setup accounts for other users on my server?
- 2. How do I exclude an entire library from being scrobbled + synced?
- 3. What do all these settings do?
+ 1. [How do I setup accounts for other users on my server?](FAQ---Configuration#1-how-do-i-setup-accounts-for-other-users-on-my-server)
+ 2. [How do I exclude an entire library from being scrobbled + synced?](FAQ---Configuration#2-how-do-i-exclude-an-entire-library-from-being-scrobbled--synced)
+ 3. [What do all these settings do?](FAQ---Configuration#3-what-do-all-these-settings-do)
 
 ### Scrobbling
 
