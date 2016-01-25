@@ -22,6 +22,6 @@
 
 ### Syncing
 
- 1. Why are watched/rated videos not being imported into Plex?
- 2. Why are watched/rated videos not being exported to my profile?
- 3. Why do syncs fail with a "[...]" message?
+ 1. [Why are watched/rated videos not being imported into Plex?](FAQ---Syncing#1-why-are-watchedrated-videos-not-being-imported-into-plex)
+ 2. [Why are watched/rated videos not being exported to my profile?](FAQ---Syncing#2-why-are-watchedrated-videos-not-being-exported-to-my-trakttv-profile)
+ 3. [Why do syncs fail with a "..." message?](FAQ---Syncing#3-why-do-syncs-fail-with-a--message)
