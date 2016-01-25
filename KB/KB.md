@@ -1,0 +1,5 @@
+| Key                                  | Code           | Message |
+|--------------------------------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [```UpgradePerformed```](KB-x100101) | ```0x100101``` | ```Plugin has been updated to [...]```                                                                                                                                     |
+| [```DowngradeUnclean```](KB-x100201) | ```0x100201``` | ```Unclean downgrade detected, see http://bit.ly/TFPx100201 for more details```                                                                                            |
+| [```TraktTimeout```](KB-x110101)     | ```0x110101``` | ```Max retries exceeded with url: [...] (Caused by ReadTimeoutError("HTTPSConnectionPool(host='api-v2launch.trakt.tv', port=443): Read timed out. (read timeout=24)",))``` |
