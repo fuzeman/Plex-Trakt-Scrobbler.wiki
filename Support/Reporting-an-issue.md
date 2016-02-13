@@ -1,5 +1,3 @@
-### How to report an issue
-
 1. Open our [issue tracker](https://github.com/trakt/Plex-Trakt-Scrobbler/issues) on GitHub
 2. Check open issues to ensure your issue hasn't already been reported
 3. If your issue hasn't been reported, create a new issue with the details listed below
