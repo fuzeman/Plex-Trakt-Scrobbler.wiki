@@ -1,5 +1,7 @@
 [**Configuration**](Configuration)  
 
+[**Installation**](Installation)  
+
 [**Frequently asked questions**](Frequently-asked-questions)  
 [General](FAQ---General)  
 [Installation](FAQ---Installation)  
