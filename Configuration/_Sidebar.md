@@ -1,31 +1,4 @@
 [**Home**](Home) > [**Configuration**](Configuration)  
 
-[Authentication PIN](Configuration#authentication-pin)  
-[Scrobble](Configuration#scrobble)  
-
-[**SYNC**](Configuration#sync)  
-[Sync - Watched](Configuration#sync---watched)  
-[Sync - Ratings](Configuration#sync---ratings)  
-[Sync - Ratings - Conflict resolution](Configuration#sync---ratings---conflict-resolution)  
-[Sync - Playback Progress](Configuration#sync---playback-progress)  
-[Sync - Collection](Configuration#sync---collection)  
-[Sync - Clean collection](Configuration#sync---clean-collection)  
-[Sync - Instant Actions](Configuration#sync---instant-actions)  
-[Sync - Run after library updates](Configuration#sync---run-after-library-updates)  
-[Sync - Run every](Configuration#sync---run-every)  
-
-[**ADVANCED**](Configuration#advanced)  
-[Matcher](Configuration#matcher)  
-[Activity mode](Configuration#activity-mode)  
-
-[**GLOBAL FILTER**](Configuration#global-filter)  
-[Global Filter - Users](Configuration#global-filter---users)  
-[Global Filter - Client Names](Configuration#global-filter---client-names)  
-[Global Filter - Client IPs](Configuration#global-filter---client-ips)  
-[Global Filter - Libraries](Configuration#global-filter---libraries)  
-
-[**LOGGING**](Configuration#logging)  
-[Logging - Events](Configuration#logging---events)  
-[Logging - Database](Configuration#logging---database)  
-[Logging - Plugin](Configuration#logging---plugin)  
-[Logging - Libraries](Configuration#logging---libraries)  
+[Sync Modes](Configuration#sync-modes)  
+[Filters](Configuration#filters)  
