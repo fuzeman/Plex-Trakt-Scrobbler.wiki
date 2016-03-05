@@ -20,6 +20,8 @@
 
    ```shell
    /etc/init.d/plexmediaserver stop
+   # or in ubuntu
+   service plexmediaserver stop
    ```
 
 5. **Copy ```Trakttv.bundle``` into the ```Plug-ins``` directory**
