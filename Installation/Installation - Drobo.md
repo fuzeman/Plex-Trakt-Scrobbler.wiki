@@ -32,15 +32,15 @@
 
 5. Open the WebTools interface at `http://<Drobo IP>:33400` or `http://<Drobo IP>:33443` and login with your Plex.tv account
 
-    ![](_assets/WebTools/login.png)
+    ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/WebTools/login.png)
 
 6. Open the "Unsupported AppStore" module:
 
-    ![](_assets/WebTools/uas.png)
+    ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/WebTools/uas.png)
 
 7. Find the "Trakt.tv" plugin listed under "Application", and click "Install":
 
-    ![](_assets/WebTools/install.png)
+    ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/WebTools/install.png)
 
 8. The "Trakt.tv" plugin should appear at `Plex/Web -> Channels` in about one minute. *(but can vary depending on the speed of your system)*
 
@@ -48,7 +48,7 @@
 
 9. Configure the plugin by clicking on the plugin settings button at `Plex/Web -> Channels`:
 
-    ![](_assets/PlexWeb/settings.png)
+    ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/PlexWeb/settings.png)
 
 
 ### Install: Manual
@@ -79,7 +79,7 @@
 
 5. Configure the plugin by clicking on the plugin settings button at `Plex/Web -> Channels`:
 
-    ![](_assets/PlexWeb/settings.png)
+    ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/PlexWeb/settings.png)
 
 
 ## Fixes
