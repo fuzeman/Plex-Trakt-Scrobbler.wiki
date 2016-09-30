@@ -13,8 +13,11 @@
 |------------------|--------------------|------------------------------------------------------------|
 | Drobo            | :white_check_mark: | [Guide: Drobo](Installation - Drobo)                       |
 | Open Media Vault | :white_check_mark: | [Guide: Open Media Vault](Installation - Open Media Vault) |
+| Synology         | :white_check_mark: | [Guide: Synology](Installation - Synology)                 |
 | unRAID           | :white_check_mark: |  &nbsp;                                                    |
 | Windows          | :white_check_mark: | [Guide: Windows](Installation - Windows)                   |
+
+*Lookup your device in the [Devices](#devices) table below for device-specific installation steps.*
 
 ## Architectures
 
@@ -84,10 +87,10 @@
 | &nbsp;          |  AS-7010T                | x86 (i3-4330)           | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          |  AS-7009R                | x86 (i3-4330)           | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          |  AS-7012R                | x86 (i3-4330)           | :white_check_mark: | &nbsp;                                                |
-| *Drobo*         | &nbsp;                   | &nbsp;                  | &nbsp;             | [Guide](Installation - Drobo)                         |
+| *Drobo*         | &nbsp;                   | &nbsp;                  | &nbsp;             | [Guide: Drobo](Installation - Drobo)                  |
 | &nbsp;          | 5N                       | ARMv7 (armadaxp)        | :white_check_mark: | &nbsp;                                                |
 | *Hardkernel*    | &nbsp;                   | &nbsp;                  | &nbsp;             | &nbsp;                                                |
-| &nbsp;          | ODROID-C1+               | ARMv7 (amlogic-s805)    | :white_check_mark: | [Guide](Installation - Hardkernel - ODROID-C1+)       |
+| &nbsp;          | ODROID-C1+               | ARMv7 (amlogic-s805)    | :white_check_mark: | [Guide: ODROID-C1+](Installation - Hardkernel#ODROID-C1+) |
 | &nbsp;          | ODROID-C2                | AArch64 (amlogic-s905)  | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | ODROID-XU4               | ARMv7 (exynos-5422)     | :grey_question:    | &nbsp;                                                |
 | *Netgear*       | &nbsp;                   | &nbsp;                  | &nbsp;             | &nbsp;                                                |
@@ -111,12 +114,12 @@
 | &nbsp;          | ReadyNAS 4312S           | x86 (e3-1245v5)         | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | ReadyNAS 4312X           | x86 (e3-1245v5)         | :white_check_mark: | &nbsp;                                                |
 | *NVIDIA*        | &nbsp;                   | &nbsp;                  | &nbsp;             | &nbsp;                                                |
-| &nbsp;          | SHIELD (16 GB)           | AArch64 (tegra-x1)      | :white_check_mark: | [Guide](Installation - NVIDIA - SHIELD)               |
-| &nbsp;          | SHIELD PRO (500 GB)      | AArch64 (tegra-x1)      | :white_check_mark: | [Guide](Installation - NVIDIA - SHIELD)               |
+| &nbsp;          | SHIELD (16 GB)           | AArch64 (tegra-x1)      | :white_check_mark: | [Guide: NVIDIA SHIELD](Installation - NVIDIA#SHIELD)  |
+| &nbsp;          | SHIELD PRO (500 GB)      | AArch64 (tegra-x1)      | :white_check_mark: | [Guide: NVIDIA SHIELD](Installation - NVIDIA#SHIELD)  |
 | *Pine64*        | &nbsp;                   | &nbsp;                  | &nbsp;             | &nbsp;                                                |
-| &nbsp;          | Pine A64 (512 MB)        | AArch64 (allwinner-a64) | :white_check_mark: | [Guide](Installation - Pine64 - Pine A64)             |
-| &nbsp;          | Pine A64+ (1 GB)         | AArch64 (allwinner-a64) | :white_check_mark: | [Guide](Installation - Pine64 - Pine A64)             |
-| &nbsp;          | Pine A64+ (2 GB)         | AArch64 (allwinner-a64) | :white_check_mark: | [Guide](Installation - Pine64 - Pine A64)             |
+| &nbsp;          | Pine A64 (512 MB)        | AArch64 (allwinner-a64) | :white_check_mark: | [Guide: Pine A64](Installation - Pine64#Pine-A64)     |
+| &nbsp;          | Pine A64+ (1 GB)         | AArch64 (allwinner-a64) | :white_check_mark: | [Guide: Pine A64](Installation - Pine64#Pine-A64)     |
+| &nbsp;          | Pine A64+ (2 GB)         | AArch64 (allwinner-a64) | :white_check_mark: | [Guide: Pine A64](Installation - Pine64#Pine-A64)     |
 | *QNAP*          | &nbsp;                   | &nbsp;                  | &nbsp;             | &nbsp;                                                |
 | &nbsp;          | HS-251+                  | &nbsp;                  | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | SS-439 Pro               | &nbsp;                  | :white_check_mark: | &nbsp;                                                |
@@ -233,10 +236,10 @@
 | &nbsp;          | DS109+                   | PowerPC (853x)          | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS110j                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS110+                   | PowerPC (853x)          | :white_check_mark: | &nbsp;                                                |
-| &nbsp;          | DS111                    | ARMv5 (88f6282)         | :grey_question: | &nbsp;                                                   |
-| &nbsp;          | DS112                    | ARMv5 (88f6282)         | :grey_question: | &nbsp;                                                   |
+| &nbsp;          | DS111                    | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
+| &nbsp;          | DS112                    | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS112j                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
-| &nbsp;          | DS112+                   | ARMv5 (88f6282)         | :grey_question: | &nbsp;                                                   |
+| &nbsp;          | DS112+                   | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS114                    | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS115                    | ARMv7 (armada375)       | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS115j                   | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
@@ -246,14 +249,14 @@
 | &nbsp;          | DS209+ II                | PowerPC (853x)          | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS210j                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS210+                   | PowerPC (853x)          | :white_check_mark: | &nbsp;                                                |
-| &nbsp;          | DS211                    | ARMv5 (88f6282)         | :grey_question: | &nbsp;                                                   |
+| &nbsp;          | DS211                    | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS211j                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
-| &nbsp;          | DS211+                   | ARMv5 (88f6282)         | :grey_question: | &nbsp;                                                   |
-| &nbsp;          | DS212                    | ARMv5 (88f6282)         | :grey_question: | &nbsp;                                                   |
+| &nbsp;          | DS211+                   | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
+| &nbsp;          | DS212                    | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS212j                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
-| &nbsp;          | DS212+                   | ARMv5 (88f6282)         | :grey_question: | &nbsp;                                                   |
-| &nbsp;          | DS213                    | ARMv5 (88f6282)         | :grey_question: | &nbsp;                                                   |
-| &nbsp;          | DS213air                 | ARMv5 (88f6282)         | :grey_question: | &nbsp;                                                   |
+| &nbsp;          | DS212+                   | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
+| &nbsp;          | DS213                    | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
+| &nbsp;          | DS213air                 | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS213j                   | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS213+                   | PowerPC (qoriq)         | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS214                    | ARMv7 (armadaxp)        | :white_check_mark: | &nbsp;                                                |
@@ -261,7 +264,7 @@
 | &nbsp;          | DS214play                | i686 (evansport)        | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS214+                   | ARMv7 (armadaxp)        | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS215j                   | ARMv7 (armada375)       | :white_check_mark: | &nbsp;                                                |
-| &nbsp;          | DS215+                   | ARMv7 (alpine212)        | :grey_question:    | &nbsp;                                                |
+| &nbsp;          | DS215+                   | ARMv7 (alpine212)       | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS216                    | ARMv7 (armada38x)       | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS216j                   | ARMv7 (armada38x)       | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS216se                  | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
@@ -272,21 +275,21 @@
 | &nbsp;          | DS409                    | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS409slim                | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS409+                   | PowerPC (853x)          | :white_check_mark: | &nbsp;                                                |
-| &nbsp;          | DS410                    | PowerPC (853x)          | :white_check_mark: | [Guide](Installation - Synology - DS410)              |
+| &nbsp;          | DS410                    | PowerPC (853x)          | :white_check_mark: | [Guide: DS410](Installation - Synology#DS410)         |
 | &nbsp;          | DS410j                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
-| &nbsp;          | DS411                    | ARMv5 (88f6282)         | :grey_question: | &nbsp;                                                   |
+| &nbsp;          | DS411                    | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS411j                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
-| &nbsp;          | DS411slim                | ARMv5 (88f6282)         | :grey_question: | &nbsp;                                                   |
+| &nbsp;          | DS411slim                | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS411+                   | x86_64                  | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS411+ II                | x86_64                  | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS412+                   | x86_64 (cedarview)      | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS413                    | PowerPC (qoriq)         | :white_check_mark: | &nbsp;                                                |
-| &nbsp;          | DS413j                   | ARMv5 (88f6282)         | :grey_question: | &nbsp;                                                   |
+| &nbsp;          | DS413j                   | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS414                    | ARMv7 (armadaxp)        | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS414slim                | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS415play                | i686 (evansport)        | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS415+                   | x86_64 (avoton)         | :white_check_mark: | &nbsp;                                                |
-| &nbsp;          | DS416                    | ARMv7 (alpine212)        | :grey_question:    | &nbsp;                                                |
+| &nbsp;          | DS416                    | ARMv7 (alpine212)       | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS416j                   | ARMv7 (armada38x)       | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS416play                | x86_64 (braswell)       | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS416slim                | ARMv7 (armada38x)       | :grey_question:    | &nbsp;                                                |
@@ -295,7 +298,7 @@
 | &nbsp;          | DS710+                   | x86_64                  | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS712+                   | x86_64                  | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS713+                   | x86_64 (cedarview)      | :white_check_mark: | &nbsp;                                                |
-| &nbsp;          | DS715                    | ARMv7 (alpine314)          | :grey_question:    | &nbsp;                                                |
+| &nbsp;          | DS715                    | ARMv7 (alpine314)       | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS716+                   | x86_64 (braswell)       | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS716+ II                | x86_64 (braswell)       | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS916+                   | x86_64 (braswell)       | :white_check_mark: | &nbsp;                                                |
@@ -303,12 +306,12 @@
 | &nbsp;          | DS1511+                  | x86_64                  | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS1512+                  | x86_64 (cedarview)      | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS1513+                  | x86_64 (cedarview)      | :white_check_mark: | &nbsp;                                                |
-| &nbsp;          | DS1515                   | ARMv7 (alpine314)          | :grey_question:    | &nbsp;                                                |
+| &nbsp;          | DS1515                   | ARMv7 (alpine314)       | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS1515+                  | x86_64 (avoton)         | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS1812+                  | x86_64 (cedarview)      | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS1813+                  | x86_64 (cedarview)      | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS1815+                  | x86_64 (avoton)         | :white_check_mark: | &nbsp;                                                |
-| &nbsp;          | DS2015xs                 | ARMv7 (alpine514)          | :grey_question:    | &nbsp;                                                |
+| &nbsp;          | DS2015xs                 | ARMv7 (alpine514)       | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS2015+                  | :grey_question:         | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS2314+                  | :grey_question:         | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | DS2411+                  | x86_64                  | :white_check_mark: | &nbsp;                                                |
@@ -317,7 +320,7 @@
 | &nbsp;          | DS3611xs                 | x86_64 (bromolow)       | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS3612xs                 | x86_64 (bromolow)       | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | DS3615xs                 | x86_64 (bromolow)       | :white_check_mark: | &nbsp;                                                |
-| &nbsp;          | RS212                    | ARMv5 (88f6282)         | :grey_question: | &nbsp;                                                   |
+| &nbsp;          | RS212                    | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | RS214                    | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | RS408(-RP)               | PowerPC (854x)          | :grey_question:    | &nbsp;                                                |
 | &nbsp;          | RS409                    | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
@@ -351,7 +354,7 @@
 | *Thecus*        | &nbsp;                   | &nbsp;                  | &nbsp;             | &nbsp;                                                |
 | &nbsp;          | &nbsp;                   | &nbsp;                  | &nbsp;             | &nbsp;                                                |
 | &nbsp;          | &nbsp;                   | &nbsp;                  | &nbsp;             | &nbsp;                                                |
-| *Western Digital* | &nbsp;                   | &nbsp;                  | &nbsp;             | &nbsp;                                                |
+| *Western Digital* | &nbsp;                 | &nbsp;                  | &nbsp;             | &nbsp;                                                |
 | &nbsp;          | My Cloud DL2100          | x86 (atom-c2350)        | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | My Cloud DL4100          | x86 (atom-c2350)        | :white_check_mark: | &nbsp;                                                |
 | &nbsp;          | My Cloud EX2             | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
