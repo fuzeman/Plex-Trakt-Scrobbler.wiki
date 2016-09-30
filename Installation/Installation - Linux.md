@@ -1,3 +1,11 @@
+**Table of Contents:**
+ - **[Installation](#installation)**
+	 - [Manual (Shell)](#install-manual-shell)
+
+## Installation
+
+### Install: Manual (Shell)
+
 1. **Open home directory**
 
    ```shell
@@ -20,7 +28,8 @@
 
    ```shell
    /etc/init.d/plexmediaserver stop
-   # or in ubuntu
+
+   # or:
    service plexmediaserver stop
    ```
 
@@ -34,4 +43,7 @@
 
    ```shell
    /etc/init.d/plexmediaserver start
+
+   # or:
+   service plexmediaserver start
    ```
