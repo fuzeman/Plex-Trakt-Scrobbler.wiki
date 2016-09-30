@@ -3,6 +3,7 @@
 | Name                                                                                                             | &nbsp;             | &nbsp;                                                     |
 |------------------------------------------------------------------------------------------------------------------|--------------------|------------------------------------------------------------|
 | ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/drobo.png)    | :white_check_mark: | [Guide: Drobo](Installation - Drobo)                       |
+| Linux                                                                                                            | :white_check_mark: | [Guide: Linux](Installation - Linux)                       |
 | Open Media Vault                                                                                                 | :white_check_mark: | [Guide: Open Media Vault](Installation - Open Media Vault) |
 | ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/synology.png) | :white_check_mark: | [Guide: Synology](Installation - Synology)                 |
 | unRAID                                                                                                           | :white_check_mark: |  &nbsp;                                                    |
