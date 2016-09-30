@@ -20,9 +20,11 @@
 5. Restart Plex Media Server
 
     **Stop Plex Media Server:**
+
     ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Windows/StopPlexMediaServer.png)
 
     **Start Plex Media Server:**
+
     ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Windows/StartPlexMediaServer.png)
 
 6. Open the WebTools interface at http://127.0.0.1:33400 or http://127.0.0.1:33443 and login with your Plex.tv account
@@ -65,9 +67,11 @@
 5. Restart Plex Media Server
 
     **Stop Plex Media Server:**
+
     ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Windows/StopPlexMediaServer.png)
 
     **Start Plex Media Server:**
+
     ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Windows/StartPlexMediaServer.png)
 
 6. The "Trakt.tv" plugin should appear at `Plex/Web -> Channels` in about one minute. *(but can vary depending on the speed of your system)*

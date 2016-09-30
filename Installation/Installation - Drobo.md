@@ -74,11 +74,13 @@
     \\<Drobo IP>\DroboApps\plex\Library\Plex Media Server\Plug-ins
     ```
 
-4. The "Trakt.tv" plugin should appear at `Plex/Web -> Channels` in about one minute. *(but can vary depending on the speed of your system)*
+4. Restart Plex Media Server
+
+5. The "Trakt.tv" plugin should appear at `Plex/Web -> Channels` in about one minute. *(but can vary depending on the speed of your system)*
 
     *If the plugin doesn't appear after waiting a few minutes: the plugin may not be installed correctly, or has crashed on startup. Please post an issue [here](https://github.com/trakt/Plex-Trakt-Scrobbler/issues) with the latest plugin [log file](https://github.com/trakt/Plex-Trakt-Scrobbler/wiki/Log-files) for support.*
 
-5. Configure the plugin by clicking on the plugin settings button at `Plex/Web -> Channels`:
+6. Configure the plugin by clicking on the plugin settings button at `Plex/Web -> Channels`:
 
     ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/PlexWeb/settings.png)
 
@@ -113,7 +115,7 @@ Copying the plugin into the `Plug-ins` folder via SMB may result in incorrect pe
 
 ### Fix: Float Type
 
-Drobo systems may require the ARM Float Type to be manually specified, this can be fixed with the following steps.
+Drobo systems may require the ARM float type to be manually specified, this can be fixed with the following steps:
 
 1. Create the `Plug-in Support/Data/com.plexapp.plugins.trakttv/advanced.ini` file with the following contents:
     ```
