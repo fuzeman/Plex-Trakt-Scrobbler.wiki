@@ -49,9 +49,10 @@
 
 1. Download the latest release of the Trakt.tv plugin
 
-    **[Stable](https://github.com/trakt/Plex-Trakt-Scrobbler/archive/master.zip) (recommended)**
-    *[Beta](https://github.com/trakt/Plex-Trakt-Scrobbler/archive/beta.zip)*
-    *[Development](https://github.com/trakt/Plex-Trakt-Scrobbler/archive/develop.zip)*
+     - **[Stable](https://github.com/trakt/Plex-Trakt-Scrobbler/archive/master.zip) (recommended)**
+     - *[Beta](https://github.com/trakt/Plex-Trakt-Scrobbler/archive/beta.zip)*
+     - *[Development](https://github.com/trakt/Plex-Trakt-Scrobbler/archive/develop.zip)*
+
 
 2. Open your `Plug-ins` folder:
 
