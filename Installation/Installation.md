@@ -1,6 +1,6 @@
 ### UAS v2
 
-*coming soon, see https://github.com/trakt/Plex-Trakt-Scrobbler/issues/264*
+Plex-Trakt can be installed via the [Unsupported AppStore V2](http://forums.plex.tv/discussion/202282)
 
 ### Manual
 
