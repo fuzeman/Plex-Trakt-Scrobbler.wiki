@@ -3,10 +3,7 @@
 | Authentication PIN                   | Authentication PIN for your Trakt.tv account                                                              
 | Scrobble                             | Enable real-time scrobbling of watched media   
 | Scrobble - Ignore Duplicates for     | The item will be scrobbled once, even if played many times within the time period. Disabling this could lead to many duplicate scrobbles
-| Sync - Watched                       | Disabled
-Synchronize - Synchronize changes between your Trakt.tv profile and Plex
-Pull - Pull changes from your Trakt.tv profile into Plex
-Push - Push changes from Plex to your Trakt.tv profile                                                            |
+| Sync - Watched                       | [Mode](#sync-modes) for syncing watch states  
 | Sync - Ratings                       | [Mode](#sync-modes) for syncing ratings                                                                   |
 | Sync - Ratings - Conflict resolution | Conflict resolution method for ratings                                                                    |
 | Sync - Playback Progress             | [Mode](#sync-modes) for syncing playback progress                                                         |
