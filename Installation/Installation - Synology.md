@@ -4,9 +4,8 @@
 	 - [Manual](#install-manual)
  - **[Fixes](#fixes)**
 	 - [Permissions](#fix-permissions)
-	 - [Float Type](#fix-float-type)
  - **[Devices](#devices)**
-	 - [DS410](#DS410)
+	 - [DS410](#ds410)
 
 ## Installation
 
