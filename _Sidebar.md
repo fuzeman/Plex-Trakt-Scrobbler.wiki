@@ -1,17 +1,21 @@
 [**Configuration**](Configuration)  
 
 [**Installation**](Installation)  
+[Windows](Installation - Windows)  
+
 [Debian](Installation - Debian %28Terminal%29)  
-[Drobo](Installation - Drobo)  
 [FreeBSD](Installation - FreeBSD %28Terminal%29)  
 [macOS](Installation - macOS %28Terminal%29)  
-[NVIDIA SHIELD](Installation - NVIDIA#SHIELD)  
-[ODROID](Installation - Hardkernel#ODROID)  
 [Open Media Vault](Installation - Open Media Vault)  
-[PINE64](Installation - Pine64)  
-[Raspberry Pi](Installation - Raspberry Pi)  
+
+[NVIDIA SHIELD](Installation - NVIDIA SHIELD)  
+
+[Drobo](Installation - Drobo)  
 [Synology](Installation - Synology)  
-[Windows](Installation - Windows)  
+
+[Hardkernel ODROID](Installation - Hardkernel ODROID)  
+[Pine A64](Installation - Pine A64)  
+[Raspberry Pi](Installation - Raspberry Pi)  
 
 [**Frequently asked questions**](Frequently-asked-questions)  
 [General](FAQ---General)  
