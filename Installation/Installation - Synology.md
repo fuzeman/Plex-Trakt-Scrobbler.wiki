@@ -1,4 +1,7 @@
 **Table of Contents:**
+ - **[Preparation](#preparation)**
+     - [Enable the "Windows File Sharing" service](#enable-the-windows-file-sharing-service)
+     - [Update permissions on the "Plex" shared folder](#update-permissions-on-the-plex-shared-folder)
  - **[Installation](#installation)**
 	 - [Unsupported AppStore (v2)](#install-unsupported-appstore-v2)
 	 - [Manual](#install-manual)
@@ -7,9 +10,11 @@
  - **[Devices](#devices)**
 	 - [DS410](#ds410)
 
-## Installation
-
 *This guide has been derived from third-party sources (forum threads, other guides, etc..), so might have errors or missing information. If you find any problems with this guide please open an issue [here](https://github.com/trakt/Plex-Trakt-Scrobbler/issues).*
+
+## Preparation
+
+*(steps required for both installation methods)*
 
 ### Enable the "Windows File Sharing" service
 
@@ -46,6 +51,8 @@
 5. Click "OK"
 
     ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Synology/ClickOk.png)
+
+## Installation
 
 ### Install: Unsupported AppStore (v2)
 
