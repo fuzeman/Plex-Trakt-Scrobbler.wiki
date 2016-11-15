@@ -6,9 +6,9 @@
 	 - [Permissions](#fix-permissions)
 	 - [Float Type](#fix-float-type)
 
-## Installation
-
 *This guide has been derived from third-party sources (forum threads, other guides, etc..), so might have errors or missing information. If you find any problems with this guide please open an issue [here](https://github.com/trakt/Plex-Trakt-Scrobbler/issues).*
+
+## Installation
 
 ### Install: Unsupported AppStore (v2)
 
