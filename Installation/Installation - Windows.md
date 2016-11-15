@@ -3,9 +3,9 @@
 	 - [Unsupported AppStore (v2)](#install-unsupported-appstore-v2)
 	 - [Manual](#install-manual)
 
-# Installation
+## Installation
 
-## Install: Unsupported AppStore (v2)
+### Install: Unsupported AppStore (v2)
 
 1. Download the latest release of the WebTools plugin from [here](https://github.com/dagalufh/WebTools.bundle/releases/latest)
 
@@ -47,7 +47,7 @@
 
     ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/PlexWeb/settings.png)
 
-## Install: Manual
+### Install: Manual
 
 1. Download the latest release of the Trakt.tv plugin
 
