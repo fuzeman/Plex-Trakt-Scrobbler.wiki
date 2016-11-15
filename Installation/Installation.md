@@ -1,13 +1,15 @@
 ## Operating Systems
 
-| Name                 | &nbsp;             | &nbsp;                                                     |
-|----------------------|--------------------|------------------------------------------------------------|
-| __Drobo__            | :white_check_mark: | [Guide: Drobo](Installation - Drobo)                       |
-| __Linux__            | :white_check_mark: | [Guide: Linux](Installation - Linux)                       |
-| __Open Media Vault__ | :white_check_mark: | [Guide: Open Media Vault](Installation - Open Media Vault) |
-| __Synology__         | :white_check_mark: | [Guide: Synology](Installation - Synology)                 |
-| __unRAID__           | :white_check_mark: |  &nbsp;                                                    |
-| __Windows__          | :white_check_mark: | [Guide: Windows](Installation - Windows)                   |
+| Name                 | &nbsp;             | &nbsp;                                                             |
+|----------------------|--------------------|--------------------------------------------------------------------|
+| __Debian__           | :white_check_mark: | [Guide: Debian (Terminal)](Installation - Debian %28Terminal%29)   |
+| __Drobo__            | :white_check_mark: | [Guide: Drobo](Installation - Drobo)                               |
+| __FreeBSD__          | :white_check_mark: | [Guide: FreeBSD (Terminal)](Installation - FreeBSD %28Terminal%29) |
+| __macOS__            | :white_check_mark: | [Guide: macOS (Terminal)](Installation - macOS %28Terminal%29)     |
+| __Open Media Vault__ | :white_check_mark: | [Guide: Open Media Vault](Installation - Open Media Vault)         |
+| __Synology__         | :white_check_mark: | [Guide: Synology](Installation - Synology)                         |
+| __unRAID__           | :white_check_mark: | &nbsp;                                                             |
+| __Windows__          | :white_check_mark: | [Guide: Windows](Installation - Windows)                           |
 
 *Lookup your device in the [Devices](#devices) table below for device-specific installation steps.*
 
