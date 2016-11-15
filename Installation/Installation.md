@@ -85,10 +85,10 @@
 | AS-7012R                                 | x86 (i3-4330)           | :white_check_mark: | &nbsp;                                                |
 | __Drobo__                                | &nbsp;                  | &nbsp;             | [Guide: Drobo](Installation - Drobo)                  |
 | 5N                                       | ARMv7 (armadaxp)        | :white_check_mark: | &nbsp;                                                |
-| __Hardkernel__                           | &nbsp;                  | &nbsp;             | &nbsp;                                                |
-| ODROID-C1+                               | ARMv7 (amlogic-s805)    | :white_check_mark: | [Guide: ODROID-C1+](Installation - Hardkernel#ODROID-C1+) |
-| ODROID-C2                                | AArch64 (amlogic-s905)  | :grey_question:    | [Guide: ODROID-C2](Installation - Hardkernel#ODROID-C2) |
-| ODROID-XU4                               | ARMv7 (exynos-5422)     | :grey_question:    | [Guide: ODROID-XU4](Installation - Hardkernel#ODROID-XU4) |
+| __Hardkernel ODROID__                    | &nbsp;                  | &nbsp;             | [Guide: Hardkernel ODROID](Installation - Hardkernel ODROID) |
+| ODROID-C1+                               | ARMv7 (amlogic-s805)    | :white_check_mark: | &nbsp;                                                |
+| ODROID-C2                                | AArch64 (amlogic-s905)  | :grey_question:    | &nbsp;                                                |
+| ODROID-XU4                               | ARMv7 (exynos-5422)     | :grey_question:    | &nbsp;                                                |
 | __NETGEAR__                              | &nbsp;                  | &nbsp;             | &nbsp;                                                | 
 | ReadyNAS 102                             | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
 | ReadyNAS 104                             | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
@@ -109,10 +109,10 @@
 | ReadyNAS 4220x                           | x86 (e3-1225v2)         | :white_check_mark: | &nbsp;                                                |
 | ReadyNAS 4312S                           | x86 (e3-1245v5)         | :white_check_mark: | &nbsp;                                                |
 | ReadyNAS 4312X                           | x86 (e3-1245v5)         | :white_check_mark: | &nbsp;                                                |
-| __NVIDIA SHIELD__                        | &nbsp;                  | &nbsp;             | [Guide: NVIDIA SHIELD](Installation - NVIDIA#SHIELD)  |
+| __NVIDIA SHIELD__                        | &nbsp;                  | &nbsp;             | [Guide: NVIDIA SHIELD](Installation - NVIDIA SHIELD)  |
 | SHIELD (16 GB)                           | AArch64 (tegra-x1)      | :white_check_mark: | &nbsp;                                                |
 | SHIELD PRO (500 GB)                      | AArch64 (tegra-x1)      | :white_check_mark: | &nbsp;                                                |
-| __PINE A64__                             | &nbsp;                  | &nbsp;             | [Guide: PINE A64](Installation - Pine64#Pine-A64)     |
+| __PINE A64__                             | &nbsp;                  | &nbsp;             | [Guide: PINE A64](Installation - Pine A64)            |
 | Pine A64 (512 MB)                        | AArch64 (allwinner-a64) | :white_check_mark: | &nbsp;                                                |
 | Pine A64+ (1 GB)                         | AArch64 (allwinner-a64) | :white_check_mark: | &nbsp;                                                |
 | Pine A64+ (2 GB)                         | AArch64 (allwinner-a64) | :white_check_mark: | &nbsp;                                                |
@@ -219,10 +219,10 @@
 | TVS-882T-i5-16G                          | &nbsp;                  | :white_check_mark: | &nbsp;                                                |
 | TVS-EC880                                | &nbsp;                  | :white_check_mark: | &nbsp;                                                |
 | TVS-EC1080                               | &nbsp;                  | :white_check_mark: | &nbsp;                                                |
-| __Raspberry Pi__                         | &nbsp;                  | &nbsp;             | &nbsp;                                                |
-| 1                                        | ARMv6 (bcm2835)         | :white_check_mark: | [Guide: Raspberry Pi 1](Installation - Raspberry Pi#Raspberry-Pi-1) |
-| 2                                        | ARMv7 (bcm2836)         | :white_check_mark: | [Guide: Raspberry Pi 2](Installation - Raspberry Pi#Raspberry-Pi-2) |
-| 3                                        | AArch64 (bcm2837)       | :white_check_mark: | [Guide: Raspberry Pi 3](Installation - Raspberry Pi#Raspberry-Pi-3) |
+| __Raspberry Pi__                         | &nbsp;                  | &nbsp;             | [Guide: Raspberry Pi](Installation - Raspberry Pi)    |
+| 1                                        | ARMv6 (bcm2835)         | :white_check_mark: | &nbsp;                                                |
+| 2                                        | ARMv7 (bcm2836)         | :white_check_mark: | &nbsp;                                                |
+| 3                                        | AArch64 (bcm2837)       | :white_check_mark: | &nbsp;                                                |
 | __Seagate__                              | &nbsp                   | &nbsp;             | &nbsp;                                                |
 | NAS                                      | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
 | NAS Pro                                  | x86 (ce-2338)           | :white_check_mark: | &nbsp;                                                |
