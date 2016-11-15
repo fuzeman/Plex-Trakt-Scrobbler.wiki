@@ -1,13 +1,13 @@
 ## Operating Systems
 
-| Name                                                                                                             | &nbsp;             | &nbsp;                                                     |
-|------------------------------------------------------------------------------------------------------------------|--------------------|------------------------------------------------------------|
-| ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/drobo.png)    | :white_check_mark: | [Guide: Drobo](Installation - Drobo)                       |
-| Linux                                                                                                            | :white_check_mark: | [Guide: Linux](Installation - Linux)                       |
-| Open Media Vault                                                                                                 | :white_check_mark: | [Guide: Open Media Vault](Installation - Open Media Vault) |
-| ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/synology.png) | :white_check_mark: | [Guide: Synology](Installation - Synology)                 |
-| unRAID                                                                                                           | :white_check_mark: |  &nbsp;                                                    |
-| Windows                                                                                                          | :white_check_mark: | [Guide: Windows](Installation - Windows)                   |
+| Name                 | &nbsp;             | &nbsp;                                                     |
+|----------------------|--------------------|------------------------------------------------------------|
+| __Drobo__            | :white_check_mark: | [Guide: Drobo](Installation - Drobo)                       |
+| __Linux__            | :white_check_mark: | [Guide: Linux](Installation - Linux)                       |
+| __Open Media Vault__ | :white_check_mark: | [Guide: Open Media Vault](Installation - Open Media Vault) |
+| __Synology__         | :white_check_mark: | [Guide: Synology](Installation - Synology)                 |
+| __unRAID__           | :white_check_mark: |  &nbsp;                                                    |
+| __Windows__          | :white_check_mark: | [Guide: Windows](Installation - Windows)                   |
 
 *Lookup your device in the [Devices](#devices) table below for device-specific installation steps.*
 
@@ -15,12 +15,12 @@
 
 | Name        | Architecture | Attributes        | UCS          | &nbsp;             | &nbsp;       |
 |-------------|--------------|-------------------|--------------|--------------------|--------------|
-| *Android*   | &nbsp;       | &nbsp;            | &nbsp;       | &nbsp;             | &nbsp;       |
+| __Android__ | &nbsp;       | &nbsp;            | &nbsp;       | &nbsp;             | &nbsp;       |
 | &nbsp;      | AArch64      | android-21        | :two: :four: | :white_check_mark: | &nbsp;       |
-| *FreeBSD*   | &nbsp;       | &nbsp;            | &nbsp;       | &nbsp;             | &nbsp;       |
+| __FreeBSD__ | &nbsp;       | &nbsp;            | &nbsp;       | &nbsp;             | &nbsp;       |
 | &nbsp;      | i386         | &nbsp;            | :two: :four: | :white_check_mark: | &nbsp;       |
 | &nbsp;      | x86_64       | &nbsp;            | :two: :four: | :white_check_mark: | &nbsp;       |
-| *Linux*     | &nbsp;       | &nbsp;            | &nbsp;       | &nbsp;             | &nbsp;       |
+| __Linux__   | &nbsp;       | &nbsp;            | &nbsp;       | &nbsp;             | &nbsp;       |
 | &nbsp;      | i386         | &nbsp;            | :two: :four: | :white_check_mark: | &nbsp;       |
 | &nbsp;      | x86_64       | &nbsp;            | :two: :four: | :white_check_mark: | &nbsp;       |
 | &nbsp;      | AArch64      | &nbsp;            | :two: :four: | :white_check_mark: | &nbsp;       |
@@ -31,19 +31,21 @@
 | &nbsp;      | ARMv7        | hf                | :four:       | :white_check_mark: | &nbsp;       |
 | &nbsp;      | ARMv7        | hf, marvell-pj4   | :four:       | :white_check_mark: | &nbsp;       |
 | &nbsp;      | PowerPC      | &nbsp;            | :two: :four: | :white_check_mark: | &nbsp;       |
-| *Mac / OSX* | &nbsp;       | &nbsp;            | &nbsp;       | &nbsp;             | &nbsp;       |
+| __macOS__   | &nbsp;       | &nbsp;            | &nbsp;       | &nbsp;             | &nbsp;       |
 | &nbsp;      | i386         | &nbsp;            | :two: :four: | :white_check_mark: | &nbsp;       |
 | &nbsp;      | x86_64       | &nbsp;            | :two: :four: | :white_check_mark: | &nbsp;       |
-| *Windows*   | &nbsp;       | &nbsp;            | &nbsp;       | &nbsp;             | &nbsp;       |
+| __Windows__ | &nbsp;       | &nbsp;            | &nbsp;       | &nbsp;             | &nbsp;       |
 | &nbsp;      | i386         | vc12              | :two: :four: | :white_check_mark: | &nbsp;       |
 | &nbsp;      | i386         | vc14              | :two: :four: | :white_check_mark: | &nbsp;                |
 | &nbsp;      | x86_64       | &nbsp;            | :two: :four: | :heavy_minus_sign: | Uses 32-bit libraries |
 
 ## Devices
 
+*Please ensure you read any guides that have been provided for your device as extra installation steps may be required. If the plugin isn't working correctly on your device post an issue [here](https://github.com/trakt/Plex-Trakt-Scrobbler/issues/new) with the device model name and the latest plugin [log file](Log-files).*
+
 | Name                                     | CPU                     | &nbsp;             | &nbsp;                                                |
 |------------------------------------------|-------------------------|--------------------|-------------------------------------------------------|
-| ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/asustor.png)|&nbsp;|&nbsp;|&nbsp;            |
+| __ASUSTOR__                              | &nbsp;                  | &nbsp;             | &nbsp;                                                |
 | AS-202T                                  | x86 (atom-ce5330)       | :white_check_mark: | &nbsp;                                                |
 | AS-204T                                  | x86 (atom-ce5330)       | :white_check_mark: | &nbsp;                                                |
 | AS-202TE                                 | x86 (atom-ce5330)       | :white_check_mark: | &nbsp;                                                |
@@ -79,13 +81,13 @@
 | AS-7010T                                 | x86 (i3-4330)           | :white_check_mark: | &nbsp;                                                |
 | AS-7009R                                 | x86 (i3-4330)           | :white_check_mark: | &nbsp;                                                |
 | AS-7012R                                 | x86 (i3-4330)           | :white_check_mark: | &nbsp;                                                |
-| ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/drobo.png)|&nbsp;|&nbsp;| [Guide: Drobo](Installation - Drobo) |
+| __Drobo__                                | &nbsp;                  | &nbsp;             | [Guide: Drobo](Installation - Drobo)                  |
 | 5N                                       | ARMv7 (armadaxp)        | :white_check_mark: | &nbsp;                                                |
-| ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/hardkernel_odroid.png)|&nbsp;|&nbsp;|&nbsp;  |
+| __Hardkernel__                           | &nbsp;                  | &nbsp;             | &nbsp;                                                |
 | ODROID-C1+                               | ARMv7 (amlogic-s805)    | :white_check_mark: | [Guide: ODROID-C1+](Installation - Hardkernel#ODROID-C1+) |
 | ODROID-C2                                | AArch64 (amlogic-s905)  | :grey_question:    | &nbsp;                                                |
 | ODROID-XU4                               | ARMv7 (exynos-5422)     | :grey_question:    | &nbsp;                                                |
-| ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/netgear.png)|&nbsp;|&nbsp;|&nbsp;            |
+| __NETGEAR__                              | &nbsp;                  | &nbsp;             | &nbsp;                                                | 
 | ReadyNAS 102                             | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
 | ReadyNAS 104                             | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
 | ReadyNAS 202                             | ARMv7 (alpine212)       | :grey_question:    | &nbsp;                                                |
@@ -105,14 +107,14 @@
 | ReadyNAS 4220x                           | x86 (e3-1225v2)         | :white_check_mark: | &nbsp;                                                |
 | ReadyNAS 4312S                           | x86 (e3-1245v5)         | :white_check_mark: | &nbsp;                                                |
 | ReadyNAS 4312X                           | x86 (e3-1245v5)         | :white_check_mark: | &nbsp;                                                |
-| ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/nvidia.png)|&nbsp;|&nbsp;|&nbsp;             |
+| __NVIDIA__                               | &nbsp;                  | &nbsp;             | &nbsp;                                                |
 | SHIELD (16 GB)                           | AArch64 (tegra-x1)      | :white_check_mark: | [Guide: NVIDIA SHIELD](Installation - NVIDIA#SHIELD)  |
 | SHIELD PRO (500 GB)                      | AArch64 (tegra-x1)      | :white_check_mark: | [Guide: NVIDIA SHIELD](Installation - NVIDIA#SHIELD)  |
-| ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/pine64.png)|&nbsp;|&nbsp;|&nbsp;             |
+| __PINE64__                               | &nbsp;                  | &nbsp;             | &nbsp;                                                |
 | Pine A64 (512 MB)                        | AArch64 (allwinner-a64) | :white_check_mark: | [Guide: Pine A64](Installation - Pine64#Pine-A64)     |
 | Pine A64+ (1 GB)                         | AArch64 (allwinner-a64) | :white_check_mark: | [Guide: Pine A64](Installation - Pine64#Pine-A64)     |
 | Pine A64+ (2 GB)                         | AArch64 (allwinner-a64) | :white_check_mark: | [Guide: Pine A64](Installation - Pine64#Pine-A64)     |
-| ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/qnap.png)|&nbsp;|&nbsp;|&nbsp;               |
+| __QNAP__                                 | &nbsp;                  | &nbsp;             | &nbsp;                                                |
 | HS-251+                                  | &nbsp;                  | :white_check_mark: | &nbsp;                                                |
 | SS-439 Pro                               | &nbsp;                  | :white_check_mark: | &nbsp;                                                |
 | SS-453 Pro                               | &nbsp;                  | :white_check_mark: | &nbsp;                                                |
@@ -215,15 +217,15 @@
 | TVS-882T-i5-16G                          | &nbsp;                  | :white_check_mark: | &nbsp;                                                |
 | TVS-EC880                                | &nbsp;                  | :white_check_mark: | &nbsp;                                                |
 | TVS-EC1080                               | &nbsp;                  | :white_check_mark: | &nbsp;                                                |
-| ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/raspberrypi.png)|&nbsp;|&nbsp;|&nbsp;        |
+| __Raspberry Pi__                         | &nbsp;                  | &nbsp;             | &nbsp;                                                |
 | 1                                        | ARMv6 (bcm2835)         | :white_check_mark: | &nbsp;                                                |
 | 2                                        | ARMv7 (bcm2836)         | :white_check_mark: | &nbsp;                                                |
 | 3                                        | AArch64 (bcm2837)       | :white_check_mark: | &nbsp;                                                |
-| ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/seagate.png)|&nbsp|&nbsp;|&nbsp;             |
+| __Seagate__                              | &nbsp                   | &nbsp;             | &nbsp;                                                |
 | NAS                                      | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
 | NAS Pro                                  | x86 (ce-2338)           | :white_check_mark: | &nbsp;                                                |
 | Personal Cloud                           | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
-| ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/synology.png)|&nbsp;|&nbsp;|&nbsp;           |
+| __Synology__                             | &nbsp;                  | &nbsp;             | &nbsp;                                                |
 | DS109                                    | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | DS109+                                   | PowerPC (853x)          | :white_check_mark: | &nbsp;                                                |
 | DS110j                                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
@@ -343,9 +345,9 @@
 | RS10613xs+                               | x86_64 (bromolow)       | :white_check_mark: | &nbsp;                                                |
 | RS10815xs+                               | x86_64 (bromolow)       | :white_check_mark: | &nbsp;                                                |
 | RS18016xs+                               | x86_64 (bromolow)       | :white_check_mark: | &nbsp;                                                |
-| ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/thecus.png)|&nbsp;|&nbsp;|&nbsp;             |
-| **TODO: Thecus**                         | &nbsp;                  | &nbsp;             | &nbsp;                                                |
-| ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/Logos/westerndigital.png)|&nbsp;|&nbsp;|&nbsp;     |
+| __Thecus__                               | &nbsp;                  | &nbsp;             | &nbsp;                                                |
+| *TODO: Thecus*                           | &nbsp;                  | &nbsp;             | &nbsp;                                                |
+| __Western Digital__                      | &nbsp;                  | &nbsp;             | &nbsp;                                                |
 | My Cloud DL2100                          | x86 (atom-c2350)        | :white_check_mark: | &nbsp;                                                |
 | My Cloud DL4100                          | x86 (atom-c2350)        | :white_check_mark: | &nbsp;                                                |
 | My Cloud EX2                             | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
