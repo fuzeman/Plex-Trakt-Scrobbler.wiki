@@ -225,7 +225,7 @@
 | NAS                                      | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
 | NAS Pro                                  | x86 (ce-2338)           | :white_check_mark: | &nbsp;                                                |
 | Personal Cloud                           | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
-| __Synology__                             | &nbsp;                  | &nbsp;             | &nbsp;                                                |
+| __Synology__                             | &nbsp;                  | &nbsp;             | [Guide: Synology](Installation - Synology)            |
 | DS109                                    | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | DS109+                                   | PowerPC (853x)          | :white_check_mark: | &nbsp;                                                |
 | DS110j                                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
@@ -269,7 +269,7 @@
 | DS409                                    | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | DS409slim                                | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | DS409+                                   | PowerPC (853x)          | :white_check_mark: | &nbsp;                                                |
-| DS410                                    | PowerPC (853x)          | :white_check_mark: | [Guide: DS410](Installation - Synology#DS410)         |
+| DS410                                    | PowerPC (853x)          | :white_check_mark: | [Guide: DS410](Installation - Synology#ds410)         |
 | DS410j                                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | DS411                                    | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
 | DS411j                                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
