@@ -1,6 +1,8 @@
 | Name                                 | Description                                                                                               |
 |:-------------------------------------|-----------------------------------------------------------------------------------------------------------|
 | Authentication PIN                   | Authentication PIN for your Trakt.tv account                                                              |
+| Scrobble - Ignore Duplicates for     | The item will be scrobbled once, even if played many times within the time period
+|
 | Scrobble                             | Enable real-time scrobbling of watched media                                                              |
 | Sync - Watched                       | [Mode](#sync-modes) for syncing watched states                                                            |
 | Sync - Ratings                       | [Mode](#sync-modes) for syncing ratings                                                                   |
