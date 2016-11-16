@@ -22,7 +22,7 @@
 3. Copy the `WebTools.bundle` folder to the `Plug-ins` folder on your system:
 
     ```shell
-    cp -r WebTools.bundle "/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/"
+    sudo cp -r WebTools.bundle "/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/"
     ```
 
 4. Restart Plex Media Server
@@ -94,7 +94,7 @@
 3. Copy the `Trakttv.bundle` folder to the `Plug-ins` folder on your system:
 
     ```shell
-    cp -r Plex-Trakt-Scrobbler-*/Trakttv.bundle "/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/"
+    sudo cp -r Plex-Trakt-Scrobbler-*/Trakttv.bundle "/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/"
     ```
 
 4. Restart Plex Media Server

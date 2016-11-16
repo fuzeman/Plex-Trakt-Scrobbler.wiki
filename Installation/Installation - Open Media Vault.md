@@ -33,7 +33,7 @@ sudo apt-get install unzip
 3. Copy the `WebTools.bundle` folder to the `Plug-ins` folder on your system:
 
     ```shell
-    cp -r WebTools.bundle "/media/<Drive>/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/"
+    sudo cp -r WebTools.bundle "/media/<Drive>/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/"
     ```
 
     The correct path can be found in the "Plex Media Server" section of the web interface:
@@ -95,7 +95,7 @@ sudo apt-get install unzip
 3. Copy the `Trakttv.bundle` folder to the `Plug-ins` folder on your system:
 
     ```shell
-    cp -r Plex-Trakt-Scrobbler-*/Trakttv.bundle "/media/<Drive>/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/"
+    sudo cp -r Plex-Trakt-Scrobbler-*/Trakttv.bundle "/media/<Drive>/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/"
     ```
 
     The correct path can be found in the "Plex Media Server" section of the web interface:

@@ -19,7 +19,7 @@ The plugin may fail to start if you haven't correctly set the permissions on ```
 
     ```shell
     cd <your plugins directory>
-    chown -R plex:plex Trakttv.bundle
+    sudo chown -R plex:plex Trakttv.bundle
     ```
 
 2. Restart Plex Media Server
