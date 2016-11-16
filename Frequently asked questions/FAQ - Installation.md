@@ -17,10 +17,11 @@ The plugin may fail to start if you haven't correctly set the permissions on ```
 
 1. Run the following commands in a shell/terminal (see [here](https://support.plex.tv/hc/en-us/articles/201106098-How-do-I-find-the-Plug-Ins-folder-) for the path to your plugins directory):
 
-    ```
+    ```shell
     cd <your plugins directory>
     chown -R plex:plex Trakttv.bundle
     ```
+
 2. Restart Plex Media Server
 
 **Note:** Depending on your setup, the ```plex``` user may be named something else. You can check the owner of the ```Plex Media Server``` process with ```ps aux | grep "Plex Media Server"```
