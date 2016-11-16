@@ -197,13 +197,13 @@ This error occurs when the plugin is installed on a mount point with the `noexec
 2. Copy native libraries into the directory for your system:
 
     ```shell
-    sudo cp -r /media/<Drive>/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/Trakttv.bundle/Contents/Libraries/Linux /var/lib/tfp/libraries/
+    sudo cp -r "/media/<Drive>/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/Trakttv.bundle/Contents/Libraries/Linux" "/var/lib/tfp/libraries/"
     ```
 
 3. Ensure native libraries have the "execute" permission set:
 
     ```shell
-    sudo find /var/lib/tfp/libraries -name "*.so" -exec chmod +x {} \;
+    sudo find "/var/lib/tfp/libraries" -name "*.so" -exec chmod +x {} \;
     ```
 
 4. Navigate to the following directory (either via SSH, or other means):
