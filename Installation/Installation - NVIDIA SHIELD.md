@@ -91,9 +91,9 @@
 
 1. **PC:** Download the latest release of the Trakt.tv plugin
 
-    [__Stable *(recommended)*__](https://github.com/trakt/Plex-Trakt-Scrobbler/archive/master.zip)
-    [Beta](https://github.com/trakt/Plex-Trakt-Scrobbler/archive/beta.zip)
-    [*Development*](https://github.com/trakt/Plex-Trakt-Scrobbler/archive/develop.zip)
+     - [__Stable *(recommended)*__](https://github.com/trakt/Plex-Trakt-Scrobbler/archive/master.zip)
+     - [Beta](https://github.com/trakt/Plex-Trakt-Scrobbler/archive/beta.zip)
+     - [*Development*](https://github.com/trakt/Plex-Trakt-Scrobbler/archive/develop.zip)
 
 2. **PC:** Extract the downloaded ZIP archive and copy the `Trakttv.bundle` folder to your network share
 
