@@ -104,13 +104,13 @@ Copying the plugin into the `Plug-ins` folder may result in incorrect permission
 
 1. Determine the user + group which has ownership of Plex Media Server:
 
-    ```
+    ```shell
     stat --format '%U:%G' "/usr/local/plexdata/Plex Media Server"
     ```
 
 2. Update ownership of the `Trakttv.bundle` folder
 
-    ```
+    ```shell
     sudo chown -R plex:plex "/usr/local/plexdata/Plex Media Server/Plug-ins/Trakttv.bundle"
     ```
 
@@ -118,6 +118,6 @@ Copying the plugin into the `Plug-ins` folder may result in incorrect permission
 
 3. Update permissions on the `Trakttv.bundle` folder
 
-    ```
+    ```shell
     sudo chmod -R 770 "/usr/local/plexdata/Plex Media Server/Plug-ins/Trakttv.bundle"
     ```

@@ -93,13 +93,13 @@ Copying the plugin into the `Plug-ins` folder via SMB may result in incorrect pe
 
 1. Determine the user + group which has ownership of Plex Media Server:
 
-    ```
+    ```shell
     stat --format '%U:%G' "/mnt/DroboFS/Shares/DroboApps/plex/Library/Plex Media Server"
     ```
 
 2. Update ownership of the `Trakttv.bundle`
 
-    ```
+    ```shell
     sudo chown -R plex:plex "/mnt/DroboFS/Shares/DroboApps/plex/Library/Plex Media Server/Plug-ins/Trakttv.bundle"
     ```
 
@@ -107,7 +107,7 @@ Copying the plugin into the `Plug-ins` folder via SMB may result in incorrect pe
 
 3. Update permissions
 
-    ```
+    ```shell
     sudo chmod -R 770 "/mnt/DroboFS/Shares/DroboApps/plex/Library/Plex Media Server/Plug-ins/Trakttv.bundle"
     ```
 
