@@ -6,7 +6,7 @@
 	 - [Manual](#install-manual)
  - **[Fixes](#fixes)**
 	 - [Permissions](#fix-permissions)
-	 - [Error: `failed to map segment from shared object: Operation not permitted`](fix-error-failed-to-map-segment-from-shared-object-operation-not-permitted)
+	 - [Error: `failed to map segment from shared object: Operation not permitted`](#fix-error-failed-to-map-segment-from-shared-object-operation-not-permitted)
 
 ## Preparation
 

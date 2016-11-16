@@ -5,7 +5,7 @@
  - **[Fixes](#fixes)**
 	 - [Permissions](#fix-permissions)
 	 - [Synology DSM CPU Type](#fix-synology-dsm-cpu-type)
-	 - [Error: `failed to map segment from shared object: Operation not permitted`](fix-error-failed-to-map-segment-from-shared-object-operation-not-permitted)
+	 - [Error: `failed to map segment from shared object: Operation not permitted`](#fix-error-failed-to-map-segment-from-shared-object-operation-not-permitted)
 
 *This guide has been derived from third-party sources (forum threads, other guides, etc..), so might have errors or missing information. If you find any problems with this guide please open an issue [here](https://github.com/trakt/Plex-Trakt-Scrobbler/issues).*
 
