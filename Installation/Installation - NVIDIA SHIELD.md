@@ -24,18 +24,20 @@
 
 4. **PC:** Open a root shell on your shield device:
 
-     - USB *(via [ADB][adb])*
+    __USB__ *(via [ADB][adb])*
 
-        ```shell
-        adb shell
-        su
-        ```
+    ```shell
+    adb shell
+    su
+    ```
 
-     - SSH *(via [PuTTY][putty] or [`openssh-client`][openssh-client], with [SSHDroid][sshdroid] or [SSHelper][sshelper] installed on shield device)*
+    __SSH__ *(via [PuTTY][putty] or [`openssh-client`][openssh-client], with [SSHDroid][sshdroid] or [SSHelper][sshelper] installed on shield device)*
 
-        ```shell
-        su
-        ```
+    ```shell
+    su
+    ```
+
+    **Note:** Ensure you check the shield interface, you may need to grant root access after running the `su` command.
 
 5. **SHIELD/SHELL:** Find the user and context for Plex Media Server:
 
@@ -55,8 +57,6 @@
     ```
 
     Replace `u:r:untrusted_app:s0:c512,c768` and `u0_a75` with the correct values from the previous step
-
-    **Note:** Ensure you check the shield interface, there may be a dialog displayed requesting root access.
 
 7. **SHIELD/SHELL:** Copy the plugin from the network share to the `Plug-ins` directory:
 
@@ -101,18 +101,20 @@
 
 4. **PC:** Open a root shell on your shield device:
 
-     - USB *(via [ADB][adb])*
+    __USB__ *(via [ADB][adb])*
 
-        ```shell
-        adb shell
-        su
-        ```
+    ```shell
+    adb shell
+    su
+    ```
 
-     - SSH *(via [PuTTY][putty] or [`openssh-client`][openssh-client], with [SSHDroid][sshdroid] or [SSHelper][sshelper] installed on shield device)*
+    __SSH__ *(via [PuTTY][putty] or [`openssh-client`][openssh-client], with [SSHDroid][sshdroid] or [SSHelper][sshelper] installed on shield device)*
 
-        ```shell
-        su
-        ```
+    ```shell
+    su
+    ```
+
+    **Note:** Ensure you check the shield interface, you may need to grant root access after running the `su` command.
 
 5. **SHIELD/SHELL:** Find the user and context for Plex Media Server:
 
@@ -132,8 +134,6 @@
     ```
 
     Replace `u:r:untrusted_app:s0:c512,c768` and `u0_a75` with the correct values from the previous step
-
-    **Note:** Ensure you check the shield interface, there may be a dialog displayed requesting root access.
 
 7. **SHIELD/SHELL:** Copy the plugin from the network share to the `Plug-ins` directory:
 
