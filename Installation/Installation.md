@@ -43,7 +43,7 @@
 
 ## Devices
 
-*Please ensure you read any guides that have been provided for your device as extra installation steps may be required. If the plugin isn't working correctly on your device post an issue [here](https://github.com/trakt/Plex-Trakt-Scrobbler/issues/new) with the device model name and the latest plugin [log file](Log-files).*
+*Please ensure you read any notes that have been provided for your device as extra installation steps may be required. If the plugin isn't working correctly on your device post an issue [here](https://github.com/trakt/Plex-Trakt-Scrobbler/issues/new) with the device model name and the latest plugin [log file](Log-files).*
 
 | Name                                     | CPU                     | &nbsp;             | &nbsp;                                                |
 |------------------------------------------|-------------------------|--------------------|-------------------------------------------------------|
@@ -271,7 +271,7 @@
 | DS409                                    | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | DS409slim                                | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | DS409+                                   | PowerPC (853x)          | :white_check_mark: | &nbsp;                                                |
-| DS410                                    | PowerPC (853x)          | :white_check_mark: | [Guide: DS410](Installation - Synology#ds410)         |
+| DS410                                    | PowerPC (853x)          | :white_check_mark: | [Notes: DS410](Installation - Synology#ds410)         |
 | DS410j                                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | DS411                                    | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
 | DS411j                                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
