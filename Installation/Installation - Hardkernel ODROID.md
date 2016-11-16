@@ -182,19 +182,19 @@ This error occurs when the plugin is installed on a mount point with the `noexec
 1. Create a new libraries cache directory on your system drive (can be located anywhere on the drive)
 
     ```shell
-    sudo mkdir -p /var/lib/tfp/libraries
+    sudo mkdir -p "/var/lib/tfp/libraries"
     ```
 
 2. Update ownership (to the user running Plex Media Server)
 
     ```shell
-    sudo chown plex:plex /var/lib/tfp/libraries
+    sudo chown plex:plex "/var/lib/tfp/libraries"
     ```
 
 3. Update permissions
 
     ```shell
-    sudo chmod -R 770 /var/lib/tfp/libraries
+    sudo chmod -R 770 "/var/lib/tfp/libraries"
     ```
 
 4. Navigate to the following directory (either via SSH, or other means):
@@ -221,7 +221,7 @@ This error occurs when the plugin is installed on a mount point with the `noexec
 1. Create a new native libraries directory on your system drive (can be located anywhere on the drive)
 
     ```shell
-    sudo mkdir -p /var/lib/tfp/libraries
+    sudo mkdir -p "/var/lib/tfp/libraries"
     ```
 
 2. Copy native libraries into the directory for your system:
