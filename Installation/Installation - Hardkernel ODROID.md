@@ -163,7 +163,7 @@ The plugin may require the `cpu_type` to be manually set to `marvell-pj4` if you
 1. Navigate to the following directory (either via SSH, or other means):
 
     ```
-    /var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-in Support/Data/com.plexapp.plugins.trakttv
+    /volume1/Plex/Library/Application Support/Plex Media Server/Plug-in Support/Data/com.plexapp.plugins.trakttv
     ```
 
 2. Create the `advanced.ini` file inside this directory with the following contents:
