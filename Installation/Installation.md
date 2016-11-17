@@ -89,6 +89,8 @@
 | ODROID-C1+                               | ARMv7 (amlogic-s805)    | :white_check_mark: | &nbsp;                                                |
 | ODROID-C2                                | AArch64 (amlogic-s905)  | :grey_question:    | &nbsp;                                                |
 | ODROID-XU4                               | ARMv7 (exynos-5422)     | :grey_question:    | &nbsp;                                                |
+| __Mele__                                 | &nbsp;                  | &nbsp;             | &nbsp;                                                |
+| A1000                                    | ARMv7 (allwinner-a10)   | :white_check_mark: | [Guide: Mele A1000](Installation - Mele A1000)        |
 | __NETGEAR__                              | &nbsp;                  | &nbsp;             | &nbsp;                                                | 
 | ReadyNAS 102                             | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
 | ReadyNAS 104                             | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
