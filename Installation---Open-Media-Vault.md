@@ -36,12 +36,6 @@ sudo apt-get install unzip
     sudo cp -r WebTools.bundle "/media/<Drive>/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/"
     ```
 
-on OMV 3.* 
-
-```shell
-    sudo cp -r WebTools.bundle "/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/"
-    ```
-
     The correct path can be found in the "Plex Media Server" section of the web interface:
 
     ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/OpenMediaVault/DatabaseFolder.png)
