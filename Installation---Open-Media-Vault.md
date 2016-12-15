@@ -34,7 +34,11 @@ sudo apt-get install unzip
 
     ```shell
     sudo cp -r WebTools.bundle "/media/<Drive>/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/"
-    ```
+    ```
+on OMV 3.* (at least for me)
+```shell
+sudo cp -r WebTools.bundle "/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/"
+```
 
     The correct path can be found in the "Plex Media Server" section of the web interface:
 
