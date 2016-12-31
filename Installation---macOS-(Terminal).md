@@ -20,7 +20,7 @@
 3. Copy the `WebTools.bundle` folder to the `Plug-ins` folder on your system:
 
     ```shell
-    sudo cp -r WebTools.bundle ~/Library/Application\ Support/Plex\ Media\ Server/Plug-ins/
+    cp -r WebTools.bundle ~/Library/Application\ Support/Plex\ Media\ Server/Plug-ins/
     ```
 
 4. Restart Plex Media Server
