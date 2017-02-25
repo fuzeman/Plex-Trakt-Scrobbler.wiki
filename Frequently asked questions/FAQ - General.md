@@ -26,7 +26,7 @@ Are we missing support for your Operating System / Platform? open an issue [here
 |---------------------|-----------------|:------------------------:|:------------------------:|------------------------------------------------------------------------------------------------------|
 | AbsTVDB             | abstvdb         | :white_check_mark:       | :heavy_minus_sign:       |                                                                                                      |
 | DVD Order           | thetvdbdvdorder | :white_check_mark:       | :heavy_minus_sign:       |                                                                                                      |
-| Hama                | hama            | :heavy_multiplication_x: | :heavy_multiplication_x: | Planned ([#190](https://github.com/trakt/Plex-Trakt-Scrobbler/issues/190)), requires mapping support |
+| Hama                | hama            | :white_check_mark:       | :white_check_mark:       |                                                                                                      |
 | IMDb                | imdb            | :heavy_minus_sign:       | :white_check_mark:       |                                                                                                      |
 | Media Center Master | mcm             | :white_check_mark:       | :heavy_multiplication_x: | Movie identifiers don't contain any imdb/tvdb id                                                     |
 | The Movie Database  | themoviedb      | :heavy_multiplication_x: | :white_check_mark:       |                                                                                                      |
