@@ -34,15 +34,13 @@ sudo apt-get install unzip
 
     ```shell
     sudo cp -r WebTools.bundle "/media/<Drive>/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/"
-```
+    ```
 
+    The correct path can be found in the "Plex Media Server" section of the web interface:
 
-    The correct path can be found in the "Plex Media Server" section of the web interface:
+    ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/OpenMediaVault/DatabaseFolder.png)
 
-![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/OpenMediaVault/DatabaseFolder.png)
-
-*   If /media/ path doesn't work try putting WebTools.bundle in path  "/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/"
-
+    *If the `/media/` path doesn't work, try install WebTools.bundle to `/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/`*
 
 4. Restart Plex Media Server
 
