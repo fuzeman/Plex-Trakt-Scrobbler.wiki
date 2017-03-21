@@ -2,14 +2,14 @@
 
 | Name                 | &nbsp;             | &nbsp;                                                             |
 |----------------------|--------------------|--------------------------------------------------------------------|
-| __Debian__           | :white_check_mark: | [Guide: Debian (Terminal)](Installation - Debian %28Terminal%29)   |
-| __Drobo__            | :white_check_mark: | [Guide: Drobo](Installation - Drobo)                               |
-| __FreeBSD__          | :white_check_mark: | [Guide: FreeBSD (Terminal)](Installation - FreeBSD %28Terminal%29) |
-| __macOS__            | :white_check_mark: | [Guide: macOS (Terminal)](Installation - macOS %28Terminal%29)     |
-| __Open Media Vault__ | :white_check_mark: | [Guide: Open Media Vault](Installation - Open Media Vault)         |
-| __Synology__         | :white_check_mark: | [Guide: Synology](Installation - Synology)                         |
+| __Debian__           | :white_check_mark: | [Guide: Debian (Terminal)](Installation---Debian-%28Terminal%29)   |
+| __Drobo__            | :white_check_mark: | [Guide: Drobo](Installation---Drobo)                               |
+| __FreeBSD__          | :white_check_mark: | [Guide: FreeBSD (Terminal)](Installation---FreeBSD-%28Terminal%29) |
+| __macOS__            | :white_check_mark: | [Guide: macOS (Terminal)](Installation---macOS-%28Terminal%29)     |
+| __Open Media Vault__ | :white_check_mark: | [Guide: Open Media Vault](Installation---Open-Media-Vault)         |
+| __Synology__         | :white_check_mark: | [Guide: Synology](Installation---Synology)                         |
 | __unRAID__           | :white_check_mark: | &nbsp;                                                             |
-| __Windows__          | :white_check_mark: | [Guide: Windows](Installation - Windows)                           |
+| __Windows__          | :white_check_mark: | [Guide: Windows](Installation---Windows)                           |
 
 *Lookup your device in the [Devices](#devices) table below for device-specific installation steps.*
 
@@ -83,14 +83,14 @@
 | AS-7010T                                 | x86 (i3-4330)           | :white_check_mark: | &nbsp;                                                |
 | AS-7009R                                 | x86 (i3-4330)           | :white_check_mark: | &nbsp;                                                |
 | AS-7012R                                 | x86 (i3-4330)           | :white_check_mark: | &nbsp;                                                |
-| __Drobo__                                | &nbsp;                  | &nbsp;             | [Guide: Drobo](Installation - Drobo)                  |
+| __Drobo__                                | &nbsp;                  | &nbsp;             | [Guide: Drobo](Installation---Drobo)                  |
 | 5N                                       | ARMv7 (armadaxp)        | :white_check_mark: | &nbsp;                                                |
-| __Hardkernel ODROID__                    | &nbsp;                  | &nbsp;             | [Guide: Hardkernel ODROID](Installation - Hardkernel ODROID) |
+| __Hardkernel ODROID__                    | &nbsp;                  | &nbsp;             | [Guide: Hardkernel ODROID](Installation---Hardkernel-ODROID) |
 | ODROID-C1+                               | ARMv7 (amlogic-s805)    | :white_check_mark: | &nbsp;                                                |
 | ODROID-C2                                | AArch64 (amlogic-s905)  | :grey_question:    | &nbsp;                                                |
 | ODROID-XU4                               | ARMv7 (exynos-5422)     | :grey_question:    | &nbsp;                                                |
 | __Mele__                                 | &nbsp;                  | &nbsp;             | &nbsp;                                                |
-| A1000                                    | ARMv7 (allwinner-a10)   | :white_check_mark: | [Guide: Mele A1000](Installation - Mele A1000)        |
+| A1000                                    | ARMv7 (allwinner-a10)   | :white_check_mark: | [Guide: Mele A1000](Installation---Mele-A1000)        |
 | __NETGEAR__                              | &nbsp;                  | &nbsp;             | &nbsp;                                                | 
 | ReadyNAS 102                             | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
 | ReadyNAS 104                             | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
@@ -111,10 +111,10 @@
 | ReadyNAS 4220x                           | x86 (e3-1225v2)         | :white_check_mark: | &nbsp;                                                |
 | ReadyNAS 4312S                           | x86 (e3-1245v5)         | :white_check_mark: | &nbsp;                                                |
 | ReadyNAS 4312X                           | x86 (e3-1245v5)         | :white_check_mark: | &nbsp;                                                |
-| __NVIDIA SHIELD__                        | &nbsp;                  | &nbsp;             | [Guide: NVIDIA SHIELD](Installation - NVIDIA SHIELD)  |
+| __NVIDIA SHIELD__                        | &nbsp;                  | &nbsp;             | [Guide: NVIDIA SHIELD](Installation---NVIDIA-SHIELD)  |
 | SHIELD (16 GB)                           | AArch64 (tegra-x1)      | :white_check_mark: | &nbsp;                                                |
 | SHIELD PRO (500 GB)                      | AArch64 (tegra-x1)      | :white_check_mark: | &nbsp;                                                |
-| __PINE A64__                             | &nbsp;                  | &nbsp;             | [Guide: PINE A64](Installation - Pine A64)            |
+| __PINE A64__                             | &nbsp;                  | &nbsp;             | [Guide: PINE A64](Installation---Pine-A64)            |
 | Pine A64 (512 MB)                        | AArch64 (allwinner-a64) | :white_check_mark: | &nbsp;                                                |
 | Pine A64+ (1 GB)                         | AArch64 (allwinner-a64) | :white_check_mark: | &nbsp;                                                |
 | Pine A64+ (2 GB)                         | AArch64 (allwinner-a64) | :white_check_mark: | &nbsp;                                                |
@@ -221,7 +221,7 @@
 | TVS-882T-i5-16G                          | &nbsp;                  | :white_check_mark: | &nbsp;                                                |
 | TVS-EC880                                | &nbsp;                  | :white_check_mark: | &nbsp;                                                |
 | TVS-EC1080                               | &nbsp;                  | :white_check_mark: | &nbsp;                                                |
-| __Raspberry Pi__                         | &nbsp;                  | &nbsp;             | [Guide: Raspberry Pi](Installation - Raspberry Pi)    |
+| __Raspberry Pi__                         | &nbsp;                  | &nbsp;             | [Guide: Raspberry Pi](Installation---Raspberry-Pi)    |
 | 1                                        | ARMv6 (bcm2835)         | :white_check_mark: | &nbsp;                                                |
 | 2                                        | ARMv7 (bcm2836)         | :white_check_mark: | &nbsp;                                                |
 | 3                                        | AArch64 (bcm2837)       | :white_check_mark: | &nbsp;                                                |
@@ -229,7 +229,7 @@
 | NAS                                      | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
 | NAS Pro                                  | x86 (ce-2338)           | :white_check_mark: | &nbsp;                                                |
 | Personal Cloud                           | ARMv7 (armada370)       | :white_check_mark: | &nbsp;                                                |
-| __Synology__                             | &nbsp;                  | &nbsp;             | [Guide: Synology](Installation - Synology)            |
+| __Synology__                             | &nbsp;                  | &nbsp;             | [Guide: Synology](Installation---Synology)            |
 | DS109                                    | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | DS109+                                   | PowerPC (853x)          | :white_check_mark: | &nbsp;                                                |
 | DS110j                                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
@@ -273,7 +273,7 @@
 | DS409                                    | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | DS409slim                                | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | DS409+                                   | PowerPC (853x)          | :white_check_mark: | &nbsp;                                                |
-| DS410                                    | PowerPC (853x)          | :white_check_mark: | [Notes: DS410](Installation - Synology#ds410)         |
+| DS410                                    | PowerPC (853x)          | :white_check_mark: | [Notes: DS410](Installation---Synology#ds410)         |
 | DS410j                                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
 | DS411                                    | ARMv5 (88f6282)         | :grey_question:    | &nbsp;                                                |
 | DS411j                                   | ARMv5 (88f6281)         | :white_check_mark: | &nbsp;                                                |
